@@ -1,0 +1,17 @@
+{
+  "entrada": "exemplos",
+  "saida": "saida",
+  "separador": ",",
+  "encoding": "utf-8",
+  "nome_arquivo_saida": "resultado.xlsx",
+  "modo_colunas": "snake_case",
+  "renomear_colunas": {},
+  "remover_apos_palavra": "Notas",
+  "colunas_para_buscar_palavra": null,
+  "incluir_linha_palavra": true,
+  "ordem_colunas": ["nome", "idade", "cidade", "estado"],
+  "manter_colunas_extras": true,
+  "remover_linhas_vazias": true,
+  "remover_colunas_vazias": true,
+  "remover_duplicadas": false
+}
