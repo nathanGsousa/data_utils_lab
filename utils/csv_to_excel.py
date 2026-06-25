@@ -8,6 +8,7 @@ from tkinter import Tk, filedialog, simpledialog
 import pandas as pd
 
 from utils.clean_tables import clean_table
+from utils.csv_reader import read_csv_checked
 
 
 class CSVToExcelConverter:
@@ -225,7 +226,7 @@ class CSVToExcelConverter:
         Lê um arquivo CSV.
         """
 
-        return pd.read_csv(
+        return read_csv_checked(
             csv_path,
             sep=self.sep,
             encoding=self.encoding,

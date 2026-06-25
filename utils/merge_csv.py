@@ -5,6 +5,7 @@ from pathlib import Path
 import pandas as pd
 
 from utils.clean_tables import clean_table
+from utils.csv_reader import read_csv_checked
 from utils.file_manager import FileManager
 
 
@@ -31,7 +32,7 @@ def merge_csv_files(
     dataframes = []
 
     for csv_file in csv_files:
-        df = pd.read_csv(csv_file, sep=sep, encoding=encoding)
+        df = read_csv_checked(csv_file, sep=sep, encoding=encoding)
         df = clean_table(df, **clean_options)
 
         if add_source_column:

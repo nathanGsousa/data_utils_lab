@@ -2,10 +2,9 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import pandas as pd
-
 from utils.clean_tables import clean_table
 from utils.config_manager import ConfigManager
+from utils.csv_reader import read_csv_checked
 from utils.csv_to_excel import CSVToExcelConverter
 from utils.merge_csv import merge_csv_files
 
@@ -189,7 +188,11 @@ def run_clean_table_with_config() -> None:
     if input_path.is_dir():
         raise ValueError("Para limpeza direta, informe um arquivo CSV no campo 'entrada'.")
 
-    df = pd.read_csv(input_path, sep=config["separador"], encoding=config["encoding"])
+    df = read_csv_checked(
+        input_path,
+        sep=config["separador"],
+        encoding=config["encoding"],
+    )
     cleaned_df = clean_table(
         df=df,
         column_name_mode=config["modo_colunas"],

@@ -28,7 +28,8 @@ tabulares, especialmente CSV.
 ├── exemplos/
 ├── saida/
 ├── requirements.txt
-└── test.py
+├── pytest.ini
+└── test_utils.py
 ```
 
 ## Como executar
@@ -48,7 +49,7 @@ python app.py
 Execute os testes:
 
 ```bash
-python test.py
+python -m pytest
 ```
 
 ## Configuracao
@@ -64,3 +65,7 @@ Campos mais usados:
 - `remover_apos_palavra`: palavra que marca o inicio de notas ou rodapes.
 - `ordem_colunas`: lista com a ordem desejada das colunas.
 - `nome_arquivo_saida`: nome do arquivo gerado em limpeza ou juncao.
+
+Ao processar uma pasta, todos os CSVs devem usar o separador configurado. Se o
+sistema encontrar um arquivo com outro separador, ele informa o nome do arquivo,
+o separador configurado e o separador detectado.

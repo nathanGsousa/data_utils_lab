@@ -1,9 +1,9 @@
 {
-  "entrada": "exemplos",
+  "entrada": "exemplos/dados_1.csv",
   "saida": "saida",
   "separador": ",",
   "encoding": "utf-8",
-  "nome_arquivo_saida": "resultado.xlsx",
+  "nome_arquivo_saida": "resultado2.xlsx",
   "modo_colunas": "snake_case",
   "renomear_colunas": {},
   "remover_apos_palavra": "Notas",
